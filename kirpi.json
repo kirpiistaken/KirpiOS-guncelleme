@@ -1,15 +1,16 @@
 {
   "app": {
-    "versionCode": 13,
-    "versionName": "0.6.5",
-    "size": 8461820,
-    "sha256": "4db12813e866d9fddb59737f92c994987e8da7aebe5d2d03e9c99c977e5d2ffa",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.6.5.apk",
+    "versionCode": 15,
+    "versionName": "0.7.1",
+    "size": 8799522,
+    "sha256": "3efd9fe27609c3674c39c6d35b61d4cbc172b3baf3761561286c33d1e3c11545",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.7.1.apk",
     "notes": [
-      "Liquid Glass kartla aynı anda hareket eder, geriden gelmez",
-      "Kişiler, Mesajlaşma ve Tarayıcı artık kendi penceresini küçülterek kapanır",
-      "Denetim ve bildirim merkezinin arkası açıldıktan sonra değişmez",
-      "Ayarlar daha çabuk açılır"
+      "Ayarlar takılmadan açılır, cam resimleri artık ekran kartında kalır",
+      "Açık uygulamalar ekranı daha çabuk gelir, parmağı bekletmek gerekmez",
+      "Ses tuşları için yeni cam çubuk",
+      "Uygulama listesi düğmesi kalktı, her şey ana ekranda",
+      "Yeni klavye sesi ve güç tuşuyla yumuşak açılış"
     ]
   }
 }
