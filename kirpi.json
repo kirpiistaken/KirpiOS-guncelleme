@@ -1,16 +1,16 @@
 {
   "app": {
-    "versionCode": 15,
-    "versionName": "0.7.1",
-    "size": 8799522,
-    "sha256": "3efd9fe27609c3674c39c6d35b61d4cbc172b3baf3761561286c33d1e3c11545",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.7.1.apk",
+    "versionCode": 16,
+    "versionName": "0.7.2",
+    "size": 8815906,
+    "sha256": "1ee05f82f56507e1c9b16726981206b6e77cf63c70e9c36bbaa827a58be7f071",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.7.2.apk",
     "notes": [
-      "Ayarlar takılmadan açılır, cam resimleri artık ekran kartında kalır",
-      "Açık uygulamalar ekranı daha çabuk gelir, parmağı bekletmek gerekmez",
-      "Ses tuşları için yeni cam çubuk",
-      "Uygulama listesi düğmesi kalktı, her şey ana ekranda",
-      "Yeni klavye sesi ve güç tuşuyla yumuşak açılış"
+      "Hızlı çizimde kalem daha çabuk tepki verir",
+      "Ayarlar beklemeden açılır",
+      "Güç tuşuna basınca ekran yumuşakça belirir",
+      "Denetim merkezinde Wi-Fi ve Bluetooth düğmesine basılı tutunca liste açılır",
+      "Ayarlar, Ses bölümünde hoparlör iyileştirme"
     ]
   }
 }
