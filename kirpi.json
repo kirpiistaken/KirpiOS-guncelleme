@@ -1,13 +1,15 @@
 {
   "app": {
-    "versionCode": 12,
-    "versionName": "0.6.4",
+    "versionCode": 13,
+    "versionName": "0.6.5",
     "size": 8461820,
-    "sha256": "9533fb94ac9d876d5f8a20bd5f487152005082073eb14bdc175e2d4bfeaf400c",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.6.4.apk",
+    "sha256": "4db12813e866d9fddb59737f92c994987e8da7aebe5d2d03e9c99c977e5d2ffa",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.6.5.apk",
     "notes": [
-      "Denetim ve bildirim merkezi yalnızca en üstten çekilince açılır",
-      "Ana ekranın içinden açılan ikinci kopyaları kaldırıldı"
+      "Liquid Glass kartla aynı anda hareket eder, geriden gelmez",
+      "Kişiler, Mesajlaşma ve Tarayıcı artık kendi penceresini küçülterek kapanır",
+      "Denetim ve bildirim merkezinin arkası açıldıktan sonra değişmez",
+      "Ayarlar daha çabuk açılır"
     ]
   }
 }
