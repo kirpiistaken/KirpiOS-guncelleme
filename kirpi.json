@@ -1,15 +1,13 @@
 {
   "app": {
-    "versionCode": 11,
-    "versionName": "0.6.3",
+    "versionCode": 12,
+    "versionName": "0.6.4",
     "size": 8461820,
-    "sha256": "3ad5d375d9a0ff49bb1f25f3f5c0c7ef7d785f9a012a260eebd04b5b3f6c7ae9",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.6.3.apk",
+    "sha256": "9533fb94ac9d876d5f8a20bd5f487152005082073eb14bdc175e2d4bfeaf400c",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.6.4.apk",
     "notes": [
-      "Ana ekran: cam kartlar artık içerikle birlikte kayar, daha az yük bindiriyor",
-      "Ana ekranda yukarı kaydırınca boş duvar kâğıdında beklemez",
-      "Üst paneller eski görüntüyle açılmaz",
-      "Ayarlar, Ekran sayfasında ölçülen hız"
+      "Denetim ve bildirim merkezi yalnızca en üstten çekilince açılır",
+      "Ana ekranın içinden açılan ikinci kopyaları kaldırıldı"
     ]
   }
 }
