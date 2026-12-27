@@ -1,0 +1,15 @@
+{
+  "app": {
+    "versionCode": 9,
+    "versionName": "0.6.1",
+    "size": 8428556,
+    "sha256": "f9fe3aa2b8b087cb212f83ec7a0c8208a53653aba0ff32708ec4d5b3bca066de",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.6.1.apk",
+    "notes": [
+      "Yeni Kirpi simgeleri ve ölçülmüş köşe eğrisi",
+      "120 Hz akıcı ekran (Ayarlar, Ekran ve parlaklık)",
+      "Net cam ve tam çözünürlüklü duvar kâğıtları",
+      "Uygulama geçişinde senin duvar kâğıdın"
+    ]
+  }
+}
