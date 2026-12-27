@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionCode": 10,
-    "versionName": "0.6.2",
-    "size": 8445436,
-    "sha256": "8c737120c4c233fe7e41ef2b119e835a9f17d1c665c5675530cf8f464767fb36",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.6.2.apk",
+    "versionCode": 11,
+    "versionName": "0.6.3",
+    "size": 8461820,
+    "sha256": "3ad5d375d9a0ff49bb1f25f3f5c0c7ef7d785f9a012a260eebd04b5b3f6c7ae9",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.6.3.apk",
     "notes": [
-      "Kirpi klavyesi: Türkçe, iPad düzeninde, aşağı çekince rakam ve işaret",
-      "Mıknatıslı klavye için Türkçe Q, Türkçe F ve İngilizce seçimi",
-      "Dişli biçiminde yeni Ayarlar simgesi",
-      "Bluetooth araması kalem gibi sessiz aygıtları da gösterir"
+      "Ana ekran: cam kartlar artık içerikle birlikte kayar, daha az yük bindiriyor",
+      "Ana ekranda yukarı kaydırınca boş duvar kâğıdında beklemez",
+      "Üst paneller eski görüntüyle açılmaz",
+      "Ayarlar, Ekran sayfasında ölçülen hız"
     ]
   }
 }
