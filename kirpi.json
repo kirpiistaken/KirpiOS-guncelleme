@@ -1,14 +1,14 @@
 {
   "app": {
-    "versionCode": 35,
-    "versionName": "0.9.12",
+    "versionCode": 36,
+    "versionName": "0.9.13",
     "size": 65318845,
-    "sha256": "73585c26c3b4ec4cd3c30c0db06875f48de521df8d3f8f29ede74622b4361911",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.12.apk",
+    "sha256": "5de7b7bf1595ae5e64facf93f5412e7a1d5a9f4e3bba724813303d981922bf21",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.13.apk",
     "notes": [
-      "Ana ekrandan ve Ayarlar'dan uygulama silme artık çalışıyor",
-      "Sildiğin uygulamanın simgesi hemen kalkar",
-      "Ayarlar'ın sağ tarafındaki camın arkası pürüzsüz"
+      "Ayarlar'da bir şey seçince sayfa artık yukarı kaymıyor, seçenekler küçük bir listede açılıyor",
+      "ChatGPT'de küçük işler için de Sol ya da Astra seçilebiliyor",
+      "Cam kartların kenarlarındaki çizgi çizgi görünüm gitti"
     ]
   },
   "webview": {
