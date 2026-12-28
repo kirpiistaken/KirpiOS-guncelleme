@@ -1,16 +1,14 @@
 {
   "app": {
-    "versionCode": 34,
-    "versionName": "0.9.11",
-    "size": 65318797,
-    "sha256": "dd9f8e6532e4087aa5797b9da20c45d48d1d4152c58402a93dbb3e8e360d9bba",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.11.apk",
+    "versionCode": 35,
+    "versionName": "0.9.12",
+    "size": 65318845,
+    "sha256": "73585c26c3b4ec4cd3c30c0db06875f48de521df8d3f8f29ede74622b4361911",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.12.apk",
     "notes": [
-      "Uygulamalardaki web sayfalarını gösteren WebView artık buradan güncellenir",
-      "Ayarlar'da yeni güvenlik durumu sayfası ve şifreli DNS seçeneği",
-      "Play Store dışından bir uygulama kurulursa haber verir",
-      "Bluetooth sayfası açık kalsa bile ekran kapanınca arama durur",
-      "İndirilen ham fotoğraflar kendiliğinden açılmaz, başka uygulamalar Kirpi'nin yetkilerini kullanamaz"
+      "Ana ekrandan ve Ayarlar'dan uygulama silme artık çalışıyor",
+      "Sildiğin uygulamanın simgesi hemen kalkar",
+      "Ayarlar'ın sağ tarafındaki camın arkası pürüzsüz"
     ]
   },
   "webview": {
