@@ -1,21 +1,20 @@
 {
   "app": {
-    "versionCode": 26,
-    "versionName": "0.9.2",
-    "size": 14426285,
-    "sha256": "d716be76f1e33914aaf24c76e650ac16f74eb31a1542e360058aa03fbe9c84ba",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.2.apk",
+    "versionCode": 29,
+    "versionName": "0.9.5",
+    "size": 65269621,
+    "sha256": "6ae1e27ec7c5cd0e99d2ae6ac43f2c173e8bc54148d1998b3aec1581e1c15648",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.5.apk",
     "notes": [
-      "Bluetooth fare desteği: sağ tık menüleri, tekerlekle sayfa değiştirme, yuvarlak imleç, köşe hareketleri",
-      "Ayarlar > Kalem ve klavye > Fare: imleç hızı ve köşe hareketleri",
-      "Yan yana iki uygulama ve küçük pencereler",
-      "Dinamik ada: müzik, sayaç, şarj ve bağlanan aygıtlar üst kenarda",
-      "Kayan bildirimler: aşağı çek, oku ve oradan yanıtla",
-      "Yeni uygulamalar: Notlar, Fotoğraflar, Saat, Takvim, Kamera, Dosyalar, Hesap makinesi",
-      "Ana ekranda klasörler, simgelerde bildirim sayısı, yeni duvar kâğıtları",
-      "Yeni bildirim paneli, paylaşma sayfası ve cam görünümü ayarı",
-      "Kilit ekranında müzik kartı, bildirime dokununca uygulaması açılır",
-      "Klavye ve kalem bağlantısı daha sağlam, geçişler daha akıcı"
+      "Canlı konuşma: Gemini ile telefonda konuşur gibi konuş, sözünü kes, tablet işlerini konuşurken yaptır",
+      "Canlı konuşurken mikrofonun sesi sürekli Google'a gider, istersen Ayarlar > Asistan'dan kapat",
+      "Asistan: güç tuşunu basılı tut, ChatGPT, Claude ya da Gemini'den birini seç",
+      "Alt kenarda sağa sola kaydırınca bir önceki ya da sonraki uygulamaya geç",
+      "Yan kenardan çekip bekleyince uygulama listesi gelir, yan yana açabilirsin",
+      "Denetim merkezi: yeni simgeler, arkada bulanık görünen uygulama",
+      "Ana ekrana Bugün, Piller ve Asistan widget'ları",
+      "Pil %20 ve %10'a inince düşük güç modunu önerir",
+      "Takvim, Google etkinlikleri gelmezse bunu söyler"
     ]
   }
 }
