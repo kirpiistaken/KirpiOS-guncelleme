@@ -11,5 +11,17 @@
       "ChatGPT hesabın bağlıysa bu işler üyeliğinin kullanım hakkından harcar, değilse API hesabından",
       "Çizimi durdurmak için \"dur\" demen ya da çiçeğe dokunman yeterli"
     ]
+  },
+  "webview": {
+    "versionCode": 815408001,
+    "versionName": "159.0.8154.80",
+    "size": 263033527,
+    "load": 130825715,
+    "sha256": "8085dc8b3504bb739e11637c634d9a7a05e2d74ce8468cee28d73bb21f858e7c",
+    "signer": "32a2fc74d731105859e5a85df16d95f102d85b22099b8064c5d8915c61dad1e0",
+    "parts": [
+      "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/webview/webview-815408001.0",
+      "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/webview/webview-815408001.1"
+    ]
   }
 }
