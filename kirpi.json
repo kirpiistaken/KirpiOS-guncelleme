@@ -1,18 +1,16 @@
 {
   "app": {
-    "versionCode": 30,
-    "versionName": "0.9.6",
-    "size": 65286017,
-    "sha256": "db000d173668013f809e1f074346544b25f8fd2061d491d3ee9a19d8657da2b6",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.6.apk",
+    "versionCode": 32,
+    "versionName": "0.9.8",
+    "size": 65302405,
+    "sha256": "d0840df177189dcf6d690e5f2a1a81465ed941769c16996e0e62980b6d8b782f",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.8.apk",
     "notes": [
-      "Asistan seni artık duyuyor: mikrofon sorunu düzeldi",
-      "Asistan açık olan her uygulamayı görür, senin yerine dokunur, yazar ve kaydırır",
-      "Ekrana dokunma iznini bir kez ister ve hatırlar; gönderme, ödeme ve silmeden önce yine sorar",
-      "Asistan işin ortasında susarsa kendisi devam eder",
-      "Hesap makinesi asistanla ve ekran okuyucuyla kullanılabilir",
-      "Müzik telefonda çalarken tablet ekranı boşuna yenilemez, pil harcamaz",
-      "Yeni sistem kuruluysa ekran dururken 60 Hz'e iner, dokununca 120 olur; Ayarlar > Ekran'dan kapatılabilir"
+      "GPT ile canlı konuşma: sözünü kesebilirsin, ekranı görür ve uygulama kullanır (OpenAI API anahtarı ister)",
+      "Ayarlar > Asistan'da GPT için küçük ya da büyük model seçilir",
+      "ChatGPT hesabı ve Claude seni daha iyi anlar: kayıtlı Gemini anahtarın varsa konuşmanı o yazıya döker",
+      "\"Hey Gemini\" beklerken daha az pil harcar",
+      "Asistanın küresi daha akıcı ve daha az işlem gücü ister"
     ]
   }
 }
