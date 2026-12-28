@@ -1,14 +1,15 @@
 {
   "app": {
-    "versionCode": 36,
-    "versionName": "0.9.13",
-    "size": 65318845,
-    "sha256": "5de7b7bf1595ae5e64facf93f5412e7a1d5a9f4e3bba724813303d981922bf21",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.13.apk",
+    "versionCode": 37,
+    "versionName": "0.9.14",
+    "size": 65387937,
+    "sha256": "3beff9d16ff2ebdae701fb87de5a964ef4529364786eaf7c4c8cc813ef79ae4b",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.14.apk",
     "notes": [
-      "Ayarlar'da bir şey seçince sayfa artık yukarı kaymıyor, seçenekler küçük bir listede açılıyor",
-      "ChatGPT'de küçük işler için de Sol ya da Astra seçilebiliyor",
-      "Cam kartların kenarlarındaki çizgi çizgi görünüm gitti"
+      "Android ayarlarındaki seçenekler artık Kirpi Ayarlar'da: erişilebilirlik, tarih ve saat, dil, hesaplar, izinler ve daha fazlası",
+      "Her uygulamanın kendi sayfası var, bir uygulama ayar isteyince de o sayfa açılıyor",
+      "Ayarlar'da geri tuşu ve başlıktaki ok bir önceki sayfaya götürüyor",
+      "Alt kenardan yana kaydırınca geçilen uygulama artık ikinci kez açılıyormuş gibi görünmüyor"
     ]
   },
   "webview": {
