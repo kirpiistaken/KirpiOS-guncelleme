@@ -1,20 +1,18 @@
 {
   "app": {
-    "versionCode": 29,
-    "versionName": "0.9.5",
-    "size": 65269621,
-    "sha256": "6ae1e27ec7c5cd0e99d2ae6ac43f2c173e8bc54148d1998b3aec1581e1c15648",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.5.apk",
+    "versionCode": 30,
+    "versionName": "0.9.6",
+    "size": 65286017,
+    "sha256": "db000d173668013f809e1f074346544b25f8fd2061d491d3ee9a19d8657da2b6",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.6.apk",
     "notes": [
-      "Canlı konuşma: Gemini ile telefonda konuşur gibi konuş, sözünü kes, tablet işlerini konuşurken yaptır",
-      "Canlı konuşurken mikrofonun sesi sürekli Google'a gider, istersen Ayarlar > Asistan'dan kapat",
-      "Asistan: güç tuşunu basılı tut, ChatGPT, Claude ya da Gemini'den birini seç",
-      "Alt kenarda sağa sola kaydırınca bir önceki ya da sonraki uygulamaya geç",
-      "Yan kenardan çekip bekleyince uygulama listesi gelir, yan yana açabilirsin",
-      "Denetim merkezi: yeni simgeler, arkada bulanık görünen uygulama",
-      "Ana ekrana Bugün, Piller ve Asistan widget'ları",
-      "Pil %20 ve %10'a inince düşük güç modunu önerir",
-      "Takvim, Google etkinlikleri gelmezse bunu söyler"
+      "Asistan seni artık duyuyor: mikrofon sorunu düzeldi",
+      "Asistan açık olan her uygulamayı görür, senin yerine dokunur, yazar ve kaydırır",
+      "Ekrana dokunma iznini bir kez ister ve hatırlar; gönderme, ödeme ve silmeden önce yine sorar",
+      "Asistan işin ortasında susarsa kendisi devam eder",
+      "Hesap makinesi asistanla ve ekran okuyucuyla kullanılabilir",
+      "Müzik telefonda çalarken tablet ekranı boşuna yenilemez, pil harcamaz",
+      "Yeni sistem kuruluysa ekran dururken 60 Hz'e iner, dokununca 120 olur; Ayarlar > Ekran'dan kapatılabilir"
     ]
   }
 }
