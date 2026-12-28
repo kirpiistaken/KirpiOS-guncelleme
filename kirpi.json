@@ -1,15 +1,16 @@
 {
   "app": {
-    "versionCode": 33,
-    "versionName": "0.9.9",
-    "size": 65302401,
-    "sha256": "7fe60793dff1470c03016ba7ae5658ce254cd4e1406efe548cc28a2d177badf4",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.9.apk",
+    "versionCode": 34,
+    "versionName": "0.9.11",
+    "size": 65318797,
+    "sha256": "dd9f8e6532e4087aa5797b9da20c45d48d1d4152c58402a93dbb3e8e360d9bba",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.11.apk",
     "notes": [
-      "GPT çizim ve zor işleri daha güçlü bir modele yaptırır, sen o sırada konuşmaya devam edersin",
-      "Ayarlar > Asistan > Zor işlerin modeli: Sol ya da Astra seçilir",
-      "ChatGPT hesabın bağlıysa bu işler üyeliğinin kullanım hakkından harcar, değilse API hesabından",
-      "Çizimi durdurmak için \"dur\" demen ya da çiçeğe dokunman yeterli"
+      "Uygulamalardaki web sayfalarını gösteren WebView artık buradan güncellenir",
+      "Ayarlar'da yeni güvenlik durumu sayfası ve şifreli DNS seçeneği",
+      "Play Store dışından bir uygulama kurulursa haber verir",
+      "Bluetooth sayfası açık kalsa bile ekran kapanınca arama durur",
+      "İndirilen ham fotoğraflar kendiliğinden açılmaz, başka uygulamalar Kirpi'nin yetkilerini kullanamaz"
     ]
   },
   "webview": {
