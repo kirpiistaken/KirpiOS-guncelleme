@@ -1,13 +1,12 @@
 {
   "app": {
-    "versionCode": 38,
-    "versionName": "0.9.15",
-    "size": 65387937,
-    "sha256": "5c2eb759fa6f600c769f7145cd7f358ee619de4c5c4ff1403909f8dcad56cfc8",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.15.apk",
+    "versionCode": 39,
+    "versionName": "0.9.16",
+    "size": 65388233,
+    "sha256": "e6514ea50d48f7abe41c840dddc0f81bd376c959dc3c023bc507ffc7bdff5996",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.16.apk",
     "notes": [
-      "Dil seçimi, kişisel sözlük ve kayıtlı ağlar artık Kirpi Ayarlar'ın içinde, Android'in desteklediği bütün diller var",
-      "Ayarlar'ın arka planı ekranla aynı boyutta ve daha ince renk geçişleriyle çiziliyor"
+      "Asistan artık yalnız kendi adını dinliyor ve video izlerken yanlışlıkla açılması zorlaştı"
     ]
   },
   "webview": {
