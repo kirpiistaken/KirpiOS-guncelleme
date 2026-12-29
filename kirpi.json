@@ -1,15 +1,13 @@
 {
   "app": {
-    "versionCode": 37,
-    "versionName": "0.9.14",
+    "versionCode": 38,
+    "versionName": "0.9.15",
     "size": 65387937,
-    "sha256": "3beff9d16ff2ebdae701fb87de5a964ef4529364786eaf7c4c8cc813ef79ae4b",
-    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.14.apk",
+    "sha256": "5c2eb759fa6f600c769f7145cd7f358ee619de4c5c4ff1403909f8dcad56cfc8",
+    "url": "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/main/KirpiOS-0.9.15.apk",
     "notes": [
-      "Android ayarlarındaki seçenekler artık Kirpi Ayarlar'da: erişilebilirlik, tarih ve saat, dil, hesaplar, izinler ve daha fazlası",
-      "Her uygulamanın kendi sayfası var, bir uygulama ayar isteyince de o sayfa açılıyor",
-      "Ayarlar'da geri tuşu ve başlıktaki ok bir önceki sayfaya götürüyor",
-      "Alt kenardan yana kaydırınca geçilen uygulama artık ikinci kez açılıyormuş gibi görünmüyor"
+      "Dil seçimi, kişisel sözlük ve kayıtlı ağlar artık Kirpi Ayarlar'ın içinde, Android'in desteklediği bütün diller var",
+      "Ayarlar'ın arka planı ekranla aynı boyutta ve daha ince renk geçişleriyle çiziliyor"
     ]
   },
   "webview": {
