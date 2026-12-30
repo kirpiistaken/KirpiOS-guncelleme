@@ -22,27 +22,33 @@
     ]
   },
   "rom": {
-    "build": 4,
-    "version": "1.1.4",
+    "build": 6,
+    "version": "1.1.6",
     "notes": [
-      "Açılışta KirpiOS animasyonu ve sesi gelir.",
-      "\"Telefon başlatılıyor\" çubuğu yerine düz siyah ekran görünür.",
-      "Paneli uzun süre sonra ilk kez çekince arkadaki uygulamalar kaybolup gelmez.",
-      "Kirpi'nin sürümü sistem güncellemesinden sonra doğru görünür."
+      "Açılış animasyonu artık yatay.",
+      "Ayarlar'da sayfa değişirken duvar kâğıdı yerinde durur, cam üstünden geçtiği yeri canlı gösterir.",
+      "Ayarlar'da ekranda görünmeyen kartlar kaydırırken boşuna çizilmez."
     ],
     "from": {
-      "2": {
-        "size": 37123772,
-        "sha256": "4bf65045967aaa004574631022125dc9cbf0010cb5efa407f922a70b840ebdb1",
+      "3": {
+        "size": 81185824,
+        "sha256": "664530596d8e5a5469b7e74a8603b2a9f082a33eb617a5941d5ad4c5a1646547",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-2-4.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-3-6.0"
         ]
       },
-      "3": {
-        "size": 6817120,
-        "sha256": "157fd2f05c76ab4572d7f5816b415bca25770ed666fa381fec0229f6e353e489",
+      "4": {
+        "size": 81179115,
+        "sha256": "d74208858d893927a9f412a475009a18ed888e61552ac80cc5ab32f4e8688e8d",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-3-4.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-4-6.0"
+        ]
+      },
+      "5": {
+        "size": 3807380,
+        "sha256": "cc678e296752e8fea4918c8d2fcfb965282ae9d102b635bc5f4c88fc1dad41ce",
+        "parts": [
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-5-6.0"
         ]
       }
     }
