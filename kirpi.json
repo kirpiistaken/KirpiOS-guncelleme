@@ -20,5 +20,23 @@
       "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/webview/webview-815408001.0",
       "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/webview/webview-815408001.1"
     ]
+  },
+  "rom": {
+    "build": 3,
+    "version": "1.1.2",
+    "notes": [
+      "Tüm sistem artık internetten güncelleniyor, kablo gerekmiyor.",
+      "Yeni sistem sen tableti kullanırken hazırlanır ve yeniden başlatınca açılır.",
+      "Yeni sistem açılamazsa tablet önceki sürüme kendisi döner."
+    ],
+    "from": {
+      "2": {
+        "size": 33510594,
+        "sha256": "ae111a2a0736252b009187baeaa1d6ce4030c8049f283f8b66a1046dfcbb8f4c",
+        "parts": [
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-2-3.0"
+        ]
+      }
+    }
   }
 }
