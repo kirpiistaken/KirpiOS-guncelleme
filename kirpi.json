@@ -22,19 +22,27 @@
     ]
   },
   "rom": {
-    "build": 3,
-    "version": "1.1.2",
+    "build": 4,
+    "version": "1.1.4",
     "notes": [
-      "Tüm sistem artık internetten güncelleniyor, kablo gerekmiyor.",
-      "Yeni sistem sen tableti kullanırken hazırlanır ve yeniden başlatınca açılır.",
-      "Yeni sistem açılamazsa tablet önceki sürüme kendisi döner."
+      "Açılışta KirpiOS animasyonu ve sesi gelir.",
+      "\"Telefon başlatılıyor\" çubuğu yerine düz siyah ekran görünür.",
+      "Paneli uzun süre sonra ilk kez çekince arkadaki uygulamalar kaybolup gelmez.",
+      "Kirpi'nin sürümü sistem güncellemesinden sonra doğru görünür."
     ],
     "from": {
       "2": {
-        "size": 33510594,
-        "sha256": "ae111a2a0736252b009187baeaa1d6ce4030c8049f283f8b66a1046dfcbb8f4c",
+        "size": 37123772,
+        "sha256": "4bf65045967aaa004574631022125dc9cbf0010cb5efa407f922a70b840ebdb1",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-2-3.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-2-4.0"
+        ]
+      },
+      "3": {
+        "size": 6817120,
+        "sha256": "157fd2f05c76ab4572d7f5816b415bca25770ed666fa381fec0229f6e353e489",
+        "parts": [
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-3-4.0"
         ]
       }
     }
