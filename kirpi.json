@@ -22,35 +22,33 @@
     ]
   },
   "rom": {
-    "build": 9,
-    "version": "1.1.8",
+    "build": 11,
+    "version": "1.1.9",
     "notes": [
-      "Açılış animasyonu ana ekran hazır olana kadar sürer, sonra yumuşakça açılır.",
-      "Panelin ilk çekilişi de hızlı.",
-      "Klavye bağlandı yazısı yalnız klavyeyi takınca çıkar.",
-      "Tabletin adı artık KirpiPad.",
-      "Müzik için ayrı ses yolu denendi, ses raporu genişledi."
+      "Açılışta ekran dönerken arada görünen tikli ekran kalktı.",
+      "Claude Code tablete kurulabiliyor: Ayarlar, Kirpi OS hakkında, Claude Code.",
+      "Ses raporu sürücünün açılıştaki cevabını da saklar."
     ],
     "from": {
-      "6": {
-        "size": 13089344,
-        "sha256": "02073edbbadf994d19bacaf7fbb0b9afca23b08460b754d29220266ade10d8b0",
+      "10": {
+        "size": 30608599,
+        "sha256": "12db45b43550f8862d6beff6a81f093eeb0ec29ee09f281bab605499f39a1eae",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-6-9.0"
-        ]
-      },
-      "7": {
-        "size": 6900746,
-        "sha256": "00e38c64ed46379d0e34b89e4c6c67355c94b17b323a14a7a0fa7cd6ca9b892a",
-        "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-7-9.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-10-11.0"
         ]
       },
       "8": {
-        "size": 3247427,
-        "sha256": "a49fa5e60e7372c863d0d42e93fbc586837803129fc9d5037b933b559b2faa2c",
+        "size": 30611259,
+        "sha256": "4be48a0c1e3807b2df74c0ae54240df8e41ebcbf7299adb2547171b9c4091650",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-8-9.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-8-11.0"
+        ]
+      },
+      "9": {
+        "size": 30616377,
+        "sha256": "af75c1c7787574a64f599ca40598c3cee58c5b72be942b916cd87e1e8db5ce4a",
+        "parts": [
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-9-11.0"
         ]
       }
     }
