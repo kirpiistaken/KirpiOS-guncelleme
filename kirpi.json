@@ -22,35 +22,35 @@
     ]
   },
   "rom": {
-    "build": 7,
-    "version": "1.1.7",
+    "build": 9,
+    "version": "1.1.8",
     "notes": [
-      "Panelin ilk çekilişi artık yumuşak. Kalem dolunca %100 yazar.",
-      "Güç menüsü artık Kirpi'nin. Güç tuşunu biraz daha uzun tutunca gelir.",
-      "Kalan Android ayar sayfaları kapatıldı, hepsi Kirpi'nin içinde.",
-      "Hoparlör sayfası: ses biçimleri, sol ve sağ denemesi.",
-      "Yedekleme ve sorun raporu gönderme eklendi."
+      "Açılış animasyonu ana ekran hazır olana kadar sürer, sonra yumuşakça açılır.",
+      "Panelin ilk çekilişi de hızlı.",
+      "Klavye bağlandı yazısı yalnız klavyeyi takınca çıkar.",
+      "Tabletin adı artık KirpiPad.",
+      "Müzik için ayrı ses yolu denendi, ses raporu genişledi."
     ],
     "from": {
-      "4": {
-        "size": 87405380,
-        "sha256": "abb81c65e0eae919e0f589be87db4c35f2c3b366538e41baa0d9bb36b9e4853f",
-        "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-4-7.0"
-        ]
-      },
-      "5": {
-        "size": 45857458,
-        "sha256": "7c3cab71aa625629983db8495bf83d42d0bae047673a3f6dfd196e5579eb8f1e",
-        "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-5-7.0"
-        ]
-      },
       "6": {
-        "size": 45293749,
-        "sha256": "9c5932916fced1d7cdc9de0ac3ab91643b958400262ab7e1c7d9cd3e00abad7f",
+        "size": 13089344,
+        "sha256": "02073edbbadf994d19bacaf7fbb0b9afca23b08460b754d29220266ade10d8b0",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-6-7.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-6-9.0"
+        ]
+      },
+      "7": {
+        "size": 6900746,
+        "sha256": "00e38c64ed46379d0e34b89e4c6c67355c94b17b323a14a7a0fa7cd6ca9b892a",
+        "parts": [
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-7-9.0"
+        ]
+      },
+      "8": {
+        "size": 3247427,
+        "sha256": "a49fa5e60e7372c863d0d42e93fbc586837803129fc9d5037b933b559b2faa2c",
+        "parts": [
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-8-9.0"
         ]
       }
     }
