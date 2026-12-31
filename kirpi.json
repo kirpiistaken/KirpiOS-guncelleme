@@ -22,34 +22,34 @@
     ]
   },
   "rom": {
-    "build": 13,
-    "version": "1.1.10",
+    "build": 14,
+    "version": "1.1.11",
     "notes": [
-      "Ekranın ortasından çıkan eski geri hareketi kapatıldı.",
-      "Denetim merkezi ilk çekilişte beklemeden parmakla iner.",
-      "Müzik Huawei'nin kendi ses düzeninden çalar. Hoparlörler sayfasındaki Geniş ses yolu düğmesiyle kapatılabilir.",
-      "Claude Code kapanınca tablet uykuya dönebilir."
+      "Tablet açılınca önce kilit ekranı gelir.",
+      "Açılıştan sonra ekran dönerken resim bir an dik görünmez.",
+      "Sesli asistan zor işleri Claude Code'a verebilir. Ayarlar, Kirpi OS hakkında, Claude Code sayfasından açılır.",
+      "Claude Code tablet açılınca kendiliğinden başlayabilir. Aynı sayfadan açılır."
     ],
     "from": {
       "10": {
-        "size": 30649312,
-        "sha256": "ff73ae8a4ab3fd72755f5e7667c2653353dc06750911b1237452284956c862ed",
+        "size": 30665687,
+        "sha256": "441f5452508c65093a161f830097e01e18eb00479652c03dc6abc97155b95953",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-10-13.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-10-14.0"
         ]
       },
       "11": {
-        "size": 63450925,
-        "sha256": "871915aafc5c16748ad2e7edb84d2e7cfd33e837dba8a8985a5e100b13019366",
+        "size": 31261800,
+        "sha256": "a6b579f9384effce5868466679ab481171235fef02769382917404660ffdc508",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-11-13.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-11-14.0"
         ]
       },
-      "9": {
-        "size": 62862187,
-        "sha256": "12e3857e90a09ea1ba3aee34521337175a58146aaaab1dee3d860f0d8218aba0",
+      "13": {
+        "size": 30643385,
+        "sha256": "f5f814ba1b161410f80aeb13c63b6d6acd1a89afbd3721442746dd19977c6a37",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-9-13.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-13-14.0"
         ]
       }
     }
