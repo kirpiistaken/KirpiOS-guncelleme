@@ -22,33 +22,34 @@
     ]
   },
   "rom": {
-    "build": 11,
-    "version": "1.1.9",
+    "build": 13,
+    "version": "1.1.10",
     "notes": [
-      "Açılışta ekran dönerken arada görünen tikli ekran kalktı.",
-      "Claude Code tablete kurulabiliyor: Ayarlar, Kirpi OS hakkında, Claude Code.",
-      "Ses raporu sürücünün açılıştaki cevabını da saklar."
+      "Ekranın ortasından çıkan eski geri hareketi kapatıldı.",
+      "Denetim merkezi ilk çekilişte beklemeden parmakla iner.",
+      "Müzik Huawei'nin kendi ses düzeninden çalar. Hoparlörler sayfasındaki Geniş ses yolu düğmesiyle kapatılabilir.",
+      "Claude Code kapanınca tablet uykuya dönebilir."
     ],
     "from": {
       "10": {
-        "size": 30608599,
-        "sha256": "12db45b43550f8862d6beff6a81f093eeb0ec29ee09f281bab605499f39a1eae",
+        "size": 30649312,
+        "sha256": "ff73ae8a4ab3fd72755f5e7667c2653353dc06750911b1237452284956c862ed",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-10-11.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-10-13.0"
         ]
       },
-      "8": {
-        "size": 30611259,
-        "sha256": "4be48a0c1e3807b2df74c0ae54240df8e41ebcbf7299adb2547171b9c4091650",
+      "11": {
+        "size": 63450925,
+        "sha256": "871915aafc5c16748ad2e7edb84d2e7cfd33e837dba8a8985a5e100b13019366",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-8-11.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-11-13.0"
         ]
       },
       "9": {
-        "size": 30616377,
-        "sha256": "af75c1c7787574a64f599ca40598c3cee58c5b72be942b916cd87e1e8db5ce4a",
+        "size": 62862187,
+        "sha256": "12e3857e90a09ea1ba3aee34521337175a58146aaaab1dee3d860f0d8218aba0",
         "parts": [
-          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-9-11.0"
+          "https://raw.githubusercontent.com/kirpiistaken/KirpiOS-guncelleme/rom/sistem-9-13.0"
         ]
       }
     }
